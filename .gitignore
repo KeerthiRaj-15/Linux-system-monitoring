@@ -1,0 +1,12 @@
+# folders
+.idea/
+.vscode/
+build/*
+monitor/
+cmake-build-debug/*
+
+# files
+*.o
+*.json
+a.out
+settings.json
